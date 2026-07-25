@@ -1,0 +1,6 @@
+{
+  "name": "妈祖掷圣杯",
+  "description": "闽台传统掷筊（问杯）民俗微信小程序/H5，包含通用版与严肃版掷圣杯、皮肤收藏、严肃记录及详细报告",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
